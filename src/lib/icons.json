@@ -30,7 +30,6 @@
 	"https://inherentlabs.ai/research/training-to-replicate#replica": "/icons/inherentlabs.ai.png",
 	"https://github.com/openai/frontier-evals/tree/main/project/paperbench": "/icons/github.com.svg",
 	"https://arxiv.org/abs/2510.24591": "/icons/arxiv.org.png",
-	"https://evidence.guide/": "/icons/evidence.guide.png",
 	"https://github.com/poldrack/ai-peer-review": "/icons/github.com.svg",
 	"https://deepthought.fortytwodegrees.org/": "/icons/deepthought.fortytwodegrees.org.png",
 	"https://www.frontiersin.org/about/artificial-intelligence": "/icons/frontiersin.org.png",
@@ -46,6 +45,7 @@
 	"https://www.thesify.ai/": "/icons/thesify.ai.svg",
 	"https://clear-skies.co.uk/": "/icons/clear-skies.co.uk.png",
 	"https://dataseer.ai/snapshot/": "/icons/dataseer.ai.png",
+	"https://evidence.guide/": "/icons/evidence.guide.png",
 	"https://imagetwin.ai/": "/icons/imagetwin.ai.png",
 	"https://octym.proofig.com/": "/icons/octym.proofig.com.png",
 	"https://www.penelope.ai/": "/icons/penelope.ai.png",
@@ -94,7 +94,7 @@
 	"https://allenai.org/asta/bench": "/icons/allenai.org.png",
 	"https://huggingface.co/datasets/futurehouse/labbench2": "/icons/huggingface.co.png",
 	"https://paperpal.com/preflight": "/icons/paperpal.com.png",
-	"https://www.anthropic.com/news/claude-science-ai-workbench": "/icons/anthropic.com.png",
+	"https://claude.com/product/claude-science": "/icons/claude.com.svg",
 	"https://phylo.bio/biomni": "/icons/phylo.bio.svg",
 	"https://www.lightconeresearch.org/": "/icons/lightconeresearch.org.svg",
 	"https://www.terminal-bench-science.ai/": "/icons/terminal-bench-science.ai.svg",
@@ -109,5 +109,6 @@
 	"https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science": "/icons/openai.com.png",
 	"https://livingscience.ai/": "/icons/livingscience.ai.png",
 	"https://github.com/aipoch/open-science": "/icons/github.com.svg",
-	"https://www.benchflow.ai/frontierphysics": "/icons/benchflow.ai.png"
+	"https://www.benchflow.ai/frontierphysics": "/icons/benchflow.ai.png",
+	"https://labs.scale.com/ai4science": "/icons/labs.scale.com.svg"
 }

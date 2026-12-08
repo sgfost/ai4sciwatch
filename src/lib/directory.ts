@@ -199,6 +199,10 @@ export const organisations = {
 	'sakana-ai': {
 		name: 'Sakana AI'
 	},
+	'scale-ai': {
+		name: 'Scale AI',
+		url: 'https://scale.com/'
+	},
 	scirenity: {
 		name: 'Scirenity',
 		url: 'https://scirenity.com/platforms'
@@ -1197,14 +1201,17 @@ export const entries: Entry[] = [
 	},
 	{
 		name: 'Claude Science',
-		url: 'https://www.anthropic.com/news/claude-science-ai-workbench',
+		url: 'https://claude.com/product/claude-science',
 		category: 'assistants',
 		sub: 'agents',
 		blurb:
-			'Anthropic’s app where an AI runs scientific analyses and checks its own citations and numbers.',
+			'Anthropic’s science plugin in Claude that runs analyses and checks its own citations and numbers.',
 		organisationIds: ['anthropic'],
-		reviewed: '2026-10-18',
-		sources: ['https://www.anthropic.com/news/claude-science-ai-workbench']
+		reviewed: '2026-12-08',
+		sources: [
+			'https://www.anthropic.com/news/claude-science-ai-workbench',
+			'https://claude.com/changelog/claude-science-moving-into-claude'
+		]
 	},
 	{
 		name: 'Biomni Lab',
@@ -1316,13 +1323,15 @@ export const entries: Entry[] = [
 		category: 'assistants',
 		sub: 'tooling',
 		blurb:
-			'Science add-on for Google’s Antigravity agent app that connects agents to 30+ life-science databases.',
+			'Google’s science add-on for Antigravity: 30+ databases, mass spec analysis, citation checks and data curation.',
 		organisationIds: ['google', 'google-deepmind'],
-		reviewed: '2026-11-10',
+		reviewed: '2026-12-08',
 		sources: [
 			'https://antigravity.google/use-cases/science/',
 			'https://github.com/google-deepmind/science-skills',
-			'https://blog.google/innovation-and-ai/technology/research/gemini-for-science-io-2026/'
+			'https://blog.google/innovation-and-ai/technology/research/gemini-for-science-io-2026/',
+			'https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/',
+			'https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/'
 		]
 	},
 	{
@@ -1397,6 +1406,20 @@ export const entries: Entry[] = [
 		organisationIds: ['benchflow'],
 		reviewed: '2026-11-10',
 		sources: ['https://arxiv.org/abs/2611.06910']
+	},
+	{
+		name: 'AI4Sci-Bench',
+		url: 'https://labs.scale.com/ai4science',
+		category: 'benchmarks',
+		blurb:
+			'100 real lab data-analysis tasks on raw data, graded by hidden checks: can an agent get the expert result?',
+		organisationIds: ['scale-ai'],
+		reviewed: '2026-12-08',
+		sources: [
+			'https://labs.scale.com/ai4science',
+			'https://labs.scale.com/blog/ai4sci',
+			'https://labs.scale.com/leaderboard/ai4sci'
+		]
 	}
 ];
 
